@@ -1,0 +1,26 @@
+{
+    "id": "3FCAF1AC",
+    "path": "C:/Users/petrinec_k/Desktop/Eurofins_to_WIN/R/NUT/02_load_DEP_EDD_For_Field_Data_ISCO.R",
+    "project_path": "R/NUT/02_load_DEP_EDD_For_Field_Data_ISCO.R",
+    "type": "r_source",
+    "hash": "3323851450",
+    "contents": "",
+    "dirty": false,
+    "created": 1796151440410.0,
+    "source_on_save": false,
+    "relative_order": 6,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "28,0",
+        "scrollLine": "0"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1795038555,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1795038555,
+    "read_only": false,
+    "read_only_alternatives": []
+}
